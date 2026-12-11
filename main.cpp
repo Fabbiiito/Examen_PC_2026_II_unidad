@@ -1,9 +1,12 @@
 #include <iostream>
-
 using namespace std;
 
 int main()
 {
-    cout << "Hello world!" << endl;
+    int a;
+    for (a = 1; a <= 100; a++)
+    {
+        cout << a << endl;
+    }
     return 0;
 }
