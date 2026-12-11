@@ -3,11 +3,13 @@ using namespace std;
 
 int main()
 {
-    int num, x;
-    cin >> num;
-    for (x = 1; x <= 12; x++)
+    int N, var, x;
+    var = 0;
+    cin >> N;
+    for (x = 1; x <= N; x++)
     {
-        cout << num << " x " << x << " = " << num * x << endl;
+        var = var + x;
     }
+    cout << var << endl;
     return 0;
 }
