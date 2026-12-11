@@ -3,15 +3,12 @@ using namespace std;
 
 int main()
 {
-    int pim, seg, x;
-    cin >> pim;
-    cin >> seg;
-    for (x = pim; x <= seg; x++)
+    int a, x;
+    cout << "Numero: ";
+    cin >> a;
+    for (x = 1; x <= 10; x++)
     {
-        if (x % 2 == 0)
-        {
-            cout << x << endl;
-        }
+        cout << a << " x " << x << " = " << a * x << endl;
     }
     return 0;
 }
