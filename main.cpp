@@ -3,10 +3,17 @@ using namespace std;
 
 int main()
 {
-    int a;
-    for (a = 1; a <= 100; a++)
+    int a, b, x;
+    cout << "Primer valor: ";
+    cin >> a;
+    cout << "Segundo valor: ";
+    cin >> b;
+    for (x = a; x <= b; x++)
     {
-        cout << a << endl;
+        if (x % 2 == 0)
+        {
+            cout << x << endl;
+        }
     }
     return 0;
 }
