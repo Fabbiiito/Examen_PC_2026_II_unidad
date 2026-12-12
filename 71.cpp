@@ -1,31 +1,29 @@
-#include <iostream>
+#include<iostream>
+#include<bits/stdc++.h>
 using namespace std;
-
-void bubbleSort(int a[], int n)
+int main()
 {
-    int i, j, x;
-    for (i = 0; i < n - 1; i++)
+    vector<int> a;
+    int t,n;
+    cin>>t;
+     for(int i=0;i<t;i++){
+        cin>>n;
+        a.push_back(n);
+    }
+
+    for(int i =0;i<t-1;i++)
     {
-        for (j = 0; j < n - i - 1; j++)
+        for (int j = 0;j<t-i-1;j++)
         {
-            if (a[j] > a[j + 1])
+            if (a[j]>a[j+1])
             {
-                x = a[j];
-                a[j] = a[j + 1];
-                a[j + 1] = x;
+                int tem=a[j+1];
+                a[j+1]=a[j];
+                a[j]=tem;
             }
         }
     }
-}
-
-int main()
-{
-    int a[5] = {5, 1, 4, 2, 8};
-    int i;
-    bubbleSort(a, 5);
-    for (i = 0; i < 5; i++)
-    {
-        cout << a[i] << " ";
-    }
+    for(int i=0;i<t;i++)
+        cout<<a[i]<<" ";
     return 0;
 }
